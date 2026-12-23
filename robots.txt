@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdulkadertamer.github.io/sitemap.xml
